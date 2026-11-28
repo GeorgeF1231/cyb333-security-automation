@@ -1,0 +1,13 @@
+Nov 20 08:15:01 server1 sshd[1201]: Failed password for root from 203.0.113.5 port 52114 ssh2
+Nov 20 08:15:04 server1 sshd[1201]: Failed password for root from 203.0.113.5 port 52116 ssh2
+Nov 20 08:15:09 server1 sshd[1203]: Failed password for invalid user admin from 203.0.113.5 port 52120 ssh2
+Nov 20 08:15:14 server1 sshd[1205]: Failed password for invalid user test from 203.0.113.5 port 52124 ssh2
+Nov 20 08:15:20 server1 sshd[1207]: Failed password for root from 203.0.113.5 port 52130 ssh2
+Nov 20 08:22:41 server1 sshd[1250]: Accepted password for george from 198.51.100.20 port 40022 ssh2
+Nov 20 08:30:12 server1 sshd[1301]: Failed password for george from 198.51.100.20 port 40100 ssh2
+Nov 20 09:01:03 server1 sshd[1344]: Failed password for invalid user oracle from 192.0.2.77 port 33210 ssh2
+Nov 20 09:01:08 server1 sshd[1346]: Failed password for invalid user oracle from 192.0.2.77 port 33214 ssh2
+Nov 20 09:01:15 server1 sshd[1348]: Failed password for root from 192.0.2.77 port 33220 ssh2
+Nov 20 09:10:00 server1 CRON[1400]: pam_unix(cron:session): session opened for user root
+this line is not a valid log entry
+Nov 20 09:45:30 server1 sshd[1450]: Accepted password for george from 198.51.100.20 port 40150 ssh2
