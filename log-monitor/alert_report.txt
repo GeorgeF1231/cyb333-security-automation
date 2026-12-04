@@ -1,0 +1,21 @@
+Log Monitor Report
+Generated: 2026-12-04 14:05:03
+Log file: c:\Users\Veteran\OneDrive\Desktop\National\CYB333 Security Automation\Week 2\cyb333-security-automation\log-monitor\sample_auth.log
+Lines read: 40
+Failed logins found: 29
+Other lines ignored: 11
+Alert threshold: 5
+
+Failed logins by IP address:
+203.0.113.5: 9 failures | users: admin, ftp, mysql, root, test | first: Nov 20 08:15:01 | last: Nov 20 10:05:27
+198.51.100.99: 7 failures | users: admin, pi, postgres, root, ubuntu | first: Nov 20 09:12:44 | last: Nov 20 09:13:15
+192.0.2.77: 6 failures | users: oracle, root | first: Nov 20 09:01:03 | last: Nov 20 10:12:20
+203.0.113.44: 3 failures | users: admin, git, root | first: Nov 20 09:33:18 | last: Nov 20 11:15:22
+192.0.2.150: 2 failures | users: guest, support | first: Nov 20 08:41:07 | last: Nov 20 10:52:36
+198.51.100.20: 1 failures | users: george | first: Nov 20 08:30:12 | last: Nov 20 08:30:12
+198.51.100.31: 1 failures | users: maria | first: Nov 20 09:20:31 | last: Nov 20 09:20:31
+
+ALERT: 3 IP address(es) with 5 or more failed logins:
+  203.0.113.5: 9 failures, last seen Nov 20 10:05:27
+  198.51.100.99: 7 failures, last seen Nov 20 09:13:15
+  192.0.2.77: 6 failures, last seen Nov 20 10:12:20

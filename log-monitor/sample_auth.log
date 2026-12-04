@@ -5,9 +5,36 @@ Nov 20 08:15:14 server1 sshd[1205]: Failed password for invalid user test from 2
 Nov 20 08:15:20 server1 sshd[1207]: Failed password for root from 203.0.113.5 port 52130 ssh2
 Nov 20 08:22:41 server1 sshd[1250]: Accepted password for george from 198.51.100.20 port 40022 ssh2
 Nov 20 08:30:12 server1 sshd[1301]: Failed password for george from 198.51.100.20 port 40100 ssh2
+Nov 20 08:41:07 server1 sshd[1322]: Failed password for invalid user guest from 192.0.2.150 port 45310 ssh2
+Nov 20 08:55:19 server1 sshd[1330]: Accepted password for maria from 198.51.100.31 port 51200 ssh2
 Nov 20 09:01:03 server1 sshd[1344]: Failed password for invalid user oracle from 192.0.2.77 port 33210 ssh2
 Nov 20 09:01:08 server1 sshd[1346]: Failed password for invalid user oracle from 192.0.2.77 port 33214 ssh2
 Nov 20 09:01:15 server1 sshd[1348]: Failed password for root from 192.0.2.77 port 33220 ssh2
 Nov 20 09:10:00 server1 CRON[1400]: pam_unix(cron:session): session opened for user root
 this line is not a valid log entry
+Nov 20 09:12:44 server1 sshd[1410]: Failed password for invalid user pi from 198.51.100.99 port 60001 ssh2
+Nov 20 09:12:47 server1 sshd[1411]: Failed password for invalid user pi from 198.51.100.99 port 60005 ssh2
+Nov 20 09:12:51 server1 sshd[1412]: Failed password for root from 198.51.100.99 port 60009 ssh2
+Nov 20 09:12:55 server1 sshd[1413]: Failed password for invalid user ubuntu from 198.51.100.99 port 60013 ssh2
+Nov 20 09:13:02 server1 sshd[1414]: Failed password for invalid user admin from 198.51.100.99 port 60017 ssh2
+Nov 20 09:13:08 server1 sshd[1415]: Failed password for root from 198.51.100.99 port 60021 ssh2
+Nov 20 09:13:15 server1 sshd[1416]: Failed password for invalid user postgres from 198.51.100.99 port 60025 ssh2
+Nov 20 09:20:31 server1 sshd[1430]: Failed password for maria from 198.51.100.31 port 51240 ssh2
+Nov 20 09:20:40 server1 sshd[1432]: Accepted password for maria from 198.51.100.31 port 51244 ssh2
+Nov 20 09:33:18 server1 sshd[1440]: Failed password for invalid user admin from 203.0.113.44 port 38800 ssh2
+Nov 20 09:33:25 server1 sshd[1441]: Failed password for root from 203.0.113.44 port 38804 ssh2
 Nov 20 09:45:30 server1 sshd[1450]: Accepted password for george from 198.51.100.20 port 40150 ssh2
+Nov 20 09:58:02 server1 CRON[1462]: pam_unix(cron:session): session closed for user root
+Nov 20 10:05:12 server1 sshd[1470]: Failed password for root from 203.0.113.5 port 52210 ssh2
+Nov 20 10:05:16 server1 sshd[1471]: Failed password for root from 203.0.113.5 port 52214 ssh2
+Nov 20 10:05:21 server1 sshd[1472]: Failed password for invalid user mysql from 203.0.113.5 port 52218 ssh2
+Nov 20 10:05:27 server1 sshd[1473]: Failed password for invalid user ftp from 203.0.113.5 port 52222 ssh2
+
+Nov 20 10:12:09 server1 sshd[1490]: Failed password for invalid user oracle from 192.0.2.77 port 33300 ssh2
+Nov 20 10:12:15 server1 sshd[1491]: Failed password for root from 192.0.2.77 port 33304 ssh2
+Nov 20 10:12:20 server1 sshd[1492]: Failed password for root from 192.0.2.77 port 33308 ssh2
+Nov 20 10:30:44 server1 sshd[1510]: Failed password for
+Nov 20 10:41:03 server1 sshd[1520]: Accepted password for george from 198.51.100.20 port 40310 ssh2
+Nov 20 10:52:36 server1 sshd[1530]: Failed password for invalid user support from 192.0.2.150 port 45390 ssh2
+Nov 20 11:03:10 server1 CRON[1540]: pam_unix(cron:session): session opened for user root
+Nov 20 11:15:22 server1 sshd[1550]: Failed password for invalid user git from 203.0.113.44 port 38900 ssh2
